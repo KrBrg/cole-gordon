@@ -614,3 +614,23 @@ Cole sounds like a working high-ticket sales operator who also runs staffing/tra
 471. “My setter just tries to set them.” — same
 472. “It's just spilling over.” — same
 473. “it's not the lease, it's the build out.” — same
+
+
+### Short posts — X (2026-11-10 to 2026-11-13)
+474. “At one point, we were doing $500k a month just from referrals…” — https://x.com/realcolegordon/status/2121362471927836985
+475. “When I started my sales training offer, I had one competitor.” — https://x.com/realcolegordon/status/2121362471927836985
+476. “After generating 75M+ that we can directly attribute to our outbound setting team…” — https://x.com/realcolegordon/status/2120592401811026040
+477. “You should use Shift. Can pick ur own dose” / “Anything above 3 is pointless tbh” — https://x.com/realcolegordon/status/2121257372924751996
+
+### Spoken — Buzzsprout 19390652 “I Made $31 Million This Year... Here's What I Learned” (2026-03-09, solo SPEAKER_00)
+478. “only give your company ideas at the rate that they can digest them” — https://www.buzzsprout.com/2624998/19390652/transcript.json
+479. “more companies die from indigestion than starvation” — same
+480. “I have a very high standard.” — same
+481. “we were spread too thin” — same
+482. “our profit has gone up by 3x” — same
+483. “So it's just a nice little profit flywheel.” — same
+484. “we basically had a 20% increase in revenue without spending a penny more on ads” — same
+
+### Spoken — Buzzsprout 20103039 “Watch Us Debate Low Ticket vs. High Ticket For Scaling to $1M/mo” (2026-11-10, host = SPEAKER_04)
+485. “What's better, selling directly to high ticket or selling low ticket and then ascending to high ticket?” — https://www.buzzsprout.com/2624998/20103039/transcript.json
+486. “building a low-ticket product and the low-ticket funnel and order bumps and all this shit, it sounds kind of complex, right?” — same

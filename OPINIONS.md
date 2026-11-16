@@ -555,3 +555,12 @@ Source: https://www.buzzsprout.com/2624998/19390651/transcript.json. Cole = SPEA
 - **Recruiting pitch: faster, cheaper, sales-only.** Closers is way faster than traditional recruiters, charges lower rates on bulk deals, only does sales, and staffs with salespeople because good salespeople know other good salespeople. Going broader means lower-middle-market, not every industry.
 - **Media build-out cost is the buildout, not the lease.** Chose not to spend ~3 months and ~150k on an office build-out before the media team is in rhythm.
 - **Pay setters well and keep fewer (X).** Raised commissions 30% and cut headcount; same spend as six months ago, performance up 50 to 70%; setters on $3k-4k a month rarely become good salespeople.
+
+
+## Focus, upside, live-transfer closers (Buzzsprout 19390652 backfill 2026-03-09; X 2026-11-10 to 13)
+Sources: https://www.buzzsprout.com/2624998/19390652/transcript.json (solo); https://x.com/realcolegordon/status/2121362471927836985, https://x.com/realcolegordon/status/2120592401811026040. Debate 20103039 (https://www.buzzsprout.com/2624998/20103039/transcript.json) is moderator-only; guests' arguments are not Cole's opinions.
+- **Feed the company ideas only as fast as it can digest them.** More companies die from indigestion than starvation. Eight minority-equity portfolio clients grew but gave poor return on effort; he cut back to three, then shut the B2C arm and kept outbound, and profit went up 3x.
+- **Exploit the upside you've already earned** before adding new initiatives; 90% of revenue came from two funnels.
+- **Live transfer closer.** Double/single-book by data, and add a floater who takes double bookings: roughly one live-transfer closer per four closer calendars; first month out-produced everyone, about +20% revenue with no extra ad spend; target 70-100 (ideally 80-100) live calls per closer per month.
+- **Referrals and positioning compound.** Early on he had one competitor in sales training and kept showing up at events until he was who people were told to talk to (about $500k/month from referrals at one point).
+- **Outbound setting teams** produced 75M+ attributable; he sells a 55-page setting SOP (promo, X).

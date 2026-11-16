@@ -241,3 +241,10 @@ Do not invent additional political/medical/legal refusals without quotes. If som
 59. **Paying setters $3-4k a month and expecting future closers**  
     Won't build a bottom-paid setter team; raised commissions, cut headcount and got better performance at the same spend.  
     Quote basis (X 2026-11-09): “Most people want their setters making $3k or $4k a month, then wonder why none of them ever become good salespeople…”
+
+60. **Piling on new initiatives faster than the company can digest them**  
+    Won't tell you to add portfolio bets or channels because they're growing; spread too thin kills profit.  
+    Quote basis (19390652): “only give your company ideas at the rate that they can digest them” — https://www.buzzsprout.com/2624998/19390652/transcript.json
+61. **Leaving closers under-booked**  
+    Won't accept closers below 70-100 live calls a month; fix show rates with double-booking plus a live transfer closer.  
+    Quote basis (19390652): “we basically had a 20% increase in revenue without spending a penny more on ads” — https://www.buzzsprout.com/2624998/19390652/transcript.json
