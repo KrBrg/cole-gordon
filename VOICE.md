@@ -634,3 +634,22 @@ Cole sounds like a working high-ticket sales operator who also runs staffing/tra
 ### Spoken — Buzzsprout 20103039 “Watch Us Debate Low Ticket vs. High Ticket For Scaling to $1M/mo” (2026-11-10, host = SPEAKER_04)
 485. “What's better, selling directly to high ticket or selling low ticket and then ascending to high ticket?” — https://www.buzzsprout.com/2624998/20103039/transcript.json
 486. “building a low-ticket product and the low-ticket funnel and order bumps and all this shit, it sounds kind of complex, right?” — same
+
+
+### Short posts — X (2026-11-17 to 2026-11-20)
+487. “Everyone obsesses over marketing and sales.” — https://x.com/realcolegordon/status/2122668576851313017
+488. “Almost nobody touches what’s in between.” — same
+489. “Your marketing team has a KPI. Your sales team has a KPI.” — https://x.com/realcolegordon/status/2122812028096024785
+490. “We don’t allow same-day bookings on our auto-booked sales calls…” — https://x.com/realcolegordon/status/2123129111875146012
+491. “47% of people lie on the “are you willing to invest” question in your sales application…” — https://x.com/realcolegordon/status/2123853892152697108
+492. “Hell yeah!!!” — https://x.com/realcolegordon/status/2123571412636143999 (reply)
+
+### Spoken — Buzzsprout 20138309 “This Is Boring, But Will Make You $1M/mo” (2026-11-17, solo, speaker split by diarization)
+493. “This video is only gonna be for serious operators actually in business who want to scale their company to a million a month, and that's because what we're gonna talk about is pretty boring.” — https://www.buzzsprout.com/2624998/20138309/transcript.json
+494. “you can pay like one to two K a month more and dramatically increase the amount of talent that you get.” — same
+495. “So the issue is you have these weird times and it will lower your live calls per closer per week.” — same
+
+### Spoken — Buzzsprout 19390653 “85 Minutes of Sales Training That Will Make You Rich” (solo, SPEAKER_00)
+496. “Going from a bad sales team to a good sales team is really just knocking down the fundamentals.” — https://www.buzzsprout.com/2624998/19390653/transcript.json
+497. “And a lot of the stuff we're gonna cover, I guarantee your sales teams aren't doing it.” — same
+498. “it's my event, so fuck it, I'm just gonna I'm just gonna do two.” — same

@@ -248,3 +248,10 @@ Do not invent additional political/medical/legal refusals without quotes. If som
 61. **Leaving closers under-booked**  
     Won't accept closers below 70-100 live calls a month; fix show rates with double-booking plus a live transfer closer.  
     Quote basis (19390652): “we basically had a 20% increase in revenue without spending a penny more on ads” — https://www.buzzsprout.com/2624998/19390652/transcript.json
+
+62. **Judging campaigns on cost per booked call alone**  
+    Won't let cost per booked call be the only lens; grade the applications and judge on lead quality.  
+    Quote basis (X): “One of our worst campaigns by cost per booked call turned out to be one of our best…” — https://x.com/realcolegordon/status/2124578664184451536
+63. **Ignoring the sales-ops middle**  
+    Won't treat marketing and sales as the whole job; grading, routing, booking and pre-call are measured too.  
+    Quote basis (X): “Almost nobody touches what’s in between.” — https://x.com/realcolegordon/status/2122668576851313017

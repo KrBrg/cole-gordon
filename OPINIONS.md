@@ -564,3 +564,13 @@ Sources: https://www.buzzsprout.com/2624998/19390652/transcript.json (solo); htt
 - **Live transfer closer.** Double/single-book by data, and add a floater who takes double bookings: roughly one live-transfer closer per four closer calendars; first month out-produced everyone, about +20% revenue with no extra ad spend; target 70-100 (ideally 80-100) live calls per closer per month.
 - **Referrals and positioning compound.** Early on he had one competitor in sales training and kept showing up at events until he was who people were told to talk to (about $500k/month from referrals at one point).
 - **Outbound setting teams** produced 75M+ attributable; he sells a 55-page setting SOP (promo, X).
+
+
+## Sales ops, application grading and sales-team fundamentals (X 2026-11-17 to 22; Buzzsprout 20138309 2026-11-17; 19390653 backfill)
+Sources: https://x.com/realcolegordon/status/2122668576851313017, https://x.com/realcolegordon/status/2122812028096024785, https://x.com/realcolegordon/status/2123129111875146012, https://x.com/realcolegordon/status/2123853892152697108, https://www.buzzsprout.com/2624998/20138309/transcript.json, https://www.buzzsprout.com/2624998/19390653/transcript.json (solo segments; speaker labels inferred from first-person content).
+- **Sales ops is the neglected middle.** "Everyone obsesses over marketing and sales. Almost nobody touches what’s in between": grading applications, routing leads, single vs. double booking, the pre-call sequence. Track it with one number: offers per closer per day, target 3+.
+- **Grade every application and route on data** (email address, phone country code): who gets single booked, double booked, or your best closer. Judge ad campaigns by application grade, not only cost per booked call.
+- **Applications lie.** "47% of people lie on the “are you willing to invest” question in your sales application… And they lie both ways", so good leads get canceled and bad ones kept.
+- **Booking windows.** No same-day bookings on auto-booked calls; pace ad spend around "the day and a half". 15-minute booking windows created awkward gaps and lowered live calls per closer (he tested it twice).
+- **Show rates and pay.** The unglamorous fixes can lift show rate 10-20% absolute and give 30-40% more live calls per closer; that lets you hire better closers at a lower commission percentage. Paying $1-2K a month more in a department can dramatically raise talent quality (his LinkedIn ads response "was ridiculous").
+- **Bad to good sales team is fundamentals:** a validated offer, lead quality and volume, discovery, the seven beliefs, and the pitch; most teams explain things in ways prospects don't get (19390653, 85-minute sales training).
