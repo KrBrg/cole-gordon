@@ -653,3 +653,13 @@ Cole sounds like a working high-ticket sales operator who also runs staffing/tra
 496. “Going from a bad sales team to a good sales team is really just knocking down the fundamentals.” — https://www.buzzsprout.com/2624998/19390653/transcript.json
 497. “And a lot of the stuff we're gonna cover, I guarantee your sales teams aren't doing it.” — same
 498. “it's my event, so fuck it, I'm just gonna I'm just gonna do two.” — same
+
+### Short posts — X (2026-11-23 to 2026-11-29)
+499. “Out of every 100 prospects we sent our pre-call video to, about 3 actually watched it…” — https://x.com/realcolegordon/status/2124986360398573907
+500. “Our setter show rate in October was 87.5%…” — https://x.com/realcolegordon/status/2124941057637183518
+501. “97% of the home services market is being completely ignored…” — https://x.com/realcolegordon/status/2125352511573790890
+502. “Nic Cole does over a million a month in his education business.” — https://x.com/realcolegordon/status/2125616707993809071
+503. “And you've probably never heard of him.” — same
+504. “I tried making broad content like Cody Sanchez and Dan Martell. It performed worse, and I hated every second of making it…” — https://x.com/realcolegordon/status/2126028218050199923
+505. “One YouTube video landed us a client everyone in our industry would know…” — https://x.com/realcolegordon/status/2126390601017114912
+506. “I wrote every video ad for our new offer in about three hours. It used to take me two or three days…” — https://x.com/realcolegordon/status/2126752993617866924
