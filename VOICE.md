@@ -663,3 +663,18 @@ Cole sounds like a working high-ticket sales operator who also runs staffing/tra
 504. “I tried making broad content like Cody Sanchez and Dan Martell. It performed worse, and I hated every second of making it…” — https://x.com/realcolegordon/status/2126028218050199923
 505. “One YouTube video landed us a client everyone in our industry would know…” — https://x.com/realcolegordon/status/2126390601017114912
 506. “I wrote every video ad for our new offer in about three hours. It used to take me two or three days…” — https://x.com/realcolegordon/status/2126752993617866924
+
+### Short posts — X (2026-11-30 to 2026-12-06)
+507. “I sat down with Vexian, who is one of the biggest YouTube strategists in the business space.” — https://x.com/realcolegordon/status/2128104400874877387
+508. “He's so big we can't even say who he works with because of NDAs.” — same
+509. “"First" is the one most business owners never think about.” — https://x.com/realcolegordon/status/2128610231215079751
+510. “One of our worst-performing YouTube videos got about 2,000 views and 200 DMs…” — https://x.com/realcolegordon/status/2127885457191035195
+511. “Everyone's telling 21-year-olds to start with content.” — https://x.com/realcolegordon/status/2128972623325343764
+512. “Most people send once a week. Some weeks we send 15, and the data says people want it.” — https://x.com/realcolegordon/status/2129289707507048513
+513. “People running $70M-a-year companies were texting me that my YouTube videos were great…but none of them were buying…” — https://x.com/realcolegordon/status/2127477766878798153
+
+### Spoken — Buzzsprout 19390642 (Spencer Vaughn / ads-and-funnels tier list; Cole inferred as SPEAKER_01 from host intro)
+514. “Yeah, and what's also interesting about that funnel is it literally does not work without a good setting team.” — https://www.buzzsprout.com/2624998/19390642/transcript.json
+515. “every two weeks, we look at show rate per campaign.” — same
+516. “It is one of those things where it can turn your sales team into order takers.” — same
+517. “Yeah, well it's yeah, that one's tough because as business owners get more savvy with AI, I think they're just gonna write their own emails.” — same
